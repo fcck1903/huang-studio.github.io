@@ -1,0 +1,302 @@
+{
+  "hero": {
+    "videoUrl": "https://assets.mixkit.co/videos/preview/mixkit-white-sand-beach-background-1564-large.mp4",
+    "title": "HUANG'S STUDIO",
+    "subtitle": "品牌視覺 · 內容行銷 · 影像敘事",
+    "btn1": "瀏覽作品",
+    "btn2": "預約諮詢"
+  },
+  "about": {
+    "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600",
+    "topTitle": "ABOUT ME",
+    "title": "全站式服務\n為老闆們省下預算",
+    "subtitle": "不只是單點執行，而是提供策略一站式服務。",
+    "desc": "在碎片化的流量時代，品牌需要的不是零散的素材，而是具有核心策略的內容佈局。我將過去操盤 70 萬流量的實戰經驗，轉化為協助品牌成長的養分。",
+    "linkText": "探索詳細服務流程 →"
+  },
+  "career": [
+    {
+      "id": 1,
+      "title": "三年實戰經驗的行銷企劃",
+      "desc": "曾任職於品牌端，深入參與從產品開發到市場推廣的每一個環節。熟悉市場脈絡與消費者心理，擅長將生硬的產品資訊轉化為動人的品牌語言，確保每一分行銷預算都能精準觸達目標受眾。",
+      "img": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800",
+      "layout": "left-img"
+    },
+    {
+      "id": 2,
+      "title": "從 0 到 70 萬流量的創作者",
+      "desc": "曾經我也是一名創作者。拿著手機穿梭巷弄，為在地小店拍攝宣傳短片。一支可靠影片意外爆紅，創造 70 萬流量，讓店家排隊。",
+      "img": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200",
+      "layout": "right-img"
+    },
+    {
+      "id": 3,
+      "title": "傳承經驗的短影音導師",
+      "desc": "將實戰經驗轉化為知識傳承。曾受邀至高職擔任短影音企劃講師，帶領學生從零開始發想腳本、運鏡拍攝。看著他們眼中的光芒，我深信影像敘事的渲染力是跨越世代的語言。",
+      "img": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800",
+      "layout": "left-img"
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "title": "社群代操",
+      "subtitle": "限時動態企劃"
+    },
+    {
+      "id": 2,
+      "title": "短影音策略",
+      "subtitle": "腳本與製作"
+    },
+    {
+      "id": 3,
+      "title": "口碑行銷",
+      "subtitle": "論壇與SEO"
+    },
+    {
+      "id": 4,
+      "title": "專欄企劃",
+      "subtitle": "深度內容撰寫"
+    },
+    {
+      "id": 5,
+      "title": "廣告電商素材",
+      "subtitle": "商品銷售頁設計"
+    },
+    {
+      "id": 6,
+      "title": "AI 商業攝影",
+      "subtitle": "質感圖生成"
+    },
+    {
+      "id": 7,
+      "title": "網紅媒合",
+      "subtitle": "自動化流程"
+    },
+    {
+      "id": 8,
+      "title": "購物網站策劃",
+      "subtitle": "一頁式 & LINE OA"
+    }
+  ],
+  "stats": [
+    {
+      "label": "醫美預約客",
+      "value": "100+"
+    },
+    {
+      "label": "Google 排名",
+      "value": "Page 1"
+    },
+    {
+      "label": "Mobile 觀看",
+      "value": "10k+"
+    },
+    {
+      "label": "廠商好評",
+      "value": "200+"
+    }
+  ],
+  "process": [
+    {
+      "step": 1,
+      "title": "需求訪談",
+      "desc": "確認目標與預算"
+    },
+    {
+      "step": 2,
+      "title": "策略提案",
+      "desc": "量身打造行銷漏斗"
+    },
+    {
+      "step": 3,
+      "title": "簽約付款",
+      "desc": "支付 50% 訂金啟動"
+    },
+    {
+      "step": 4,
+      "title": "執行製作",
+      "desc": "定期回報進度"
+    }
+  ],
+  "pricing": {
+    "title": "方案與價格",
+    "subtitle": "依照你的使用情境選擇最適合的方案。",
+    "plans": [
+      {
+        "title": "入門方案",
+        "price": "$0",
+        "period": "/月",
+        "features": [
+          "可啟用 1 組交易機器人",
+          "最多支援 1 倍槓桿",
+          "單筆下單金額上限 500USDT"
+        ],
+        "btnText": "立即開始",
+        "isPopular": false
+      },
+      {
+        "title": "專業方案",
+        "price": "$99",
+        "period": "/月",
+        "features": [
+          "可啟用 10 組交易機器人",
+          "單筆下單金額無上限",
+          "支援複利模式",
+          "支援自訂槓桿倍數"
+        ],
+        "btnText": "立即開始",
+        "isPopular": true
+      },
+      {
+        "title": "進階方案",
+        "price": "客製化",
+        "period": "",
+        "features": [
+          "含專業方案所有功能",
+          "客製化策略開發",
+          "專屬技術與客服支援"
+        ],
+        "btnText": "聯絡我們",
+        "isPopular": false
+      }
+    ],
+    "cta": {
+      "title": "準備好啟動你的自動化交易流程了嗎？",
+      "btn": "立即開始"
+    }
+  },
+  "aiCompare": {
+    "beforeImg": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000",
+    "afterImg": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000",
+    "brand": "Nano Banana Pro",
+    "title": "顛覆傳統商業攝影",
+    "desc": "提供產品原圖，即刻生成商業圖"
+  },
+  "portfolio": {
+    "social": [
+      {
+        "img": "blob:https://4b4jzyaqj6isblzqv540vi7inrkm56k50aivdikn5x1iklaepy-h839267052.scf.usercontent.goog/ff7da8cb-c7d1-4392-bb34-2a974857fa94",
+        "desc": "社群貼文範例"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500",
+        "desc": "社群貼文範例"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500",
+        "desc": "社群貼文範例"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500",
+        "desc": "社群貼文範例"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500",
+        "desc": "社群貼文範例"
+      }
+    ],
+    "story": [
+      {
+        "img": "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=500",
+        "desc": "限動企劃"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=500",
+        "desc": "限動企劃"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=500",
+        "desc": "限動企劃"
+      }
+    ],
+    "column": [
+      {
+        "img": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500",
+        "desc": "專欄文章"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500",
+        "desc": "專欄文章"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500",
+        "desc": "專欄文章"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500",
+        "desc": "專欄文章"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500",
+        "desc": "專欄文章"
+      }
+    ],
+    "video": [
+      {
+        "img": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=500",
+        "desc": "短影音封面",
+        "isVideo": true
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=500",
+        "desc": "短影音封面",
+        "isVideo": true
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=500",
+        "desc": "短影音封面",
+        "isVideo": true
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=500",
+        "desc": "短影音封面",
+        "isVideo": true
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=500",
+        "desc": "短影音封面",
+        "isVideo": true
+      }
+    ],
+    "dm": [
+      {
+        "img": "https://images.unsplash.com/photo-1542204637-e67bc7d41e48?w=500",
+        "desc": "DM 平面設計"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1542204637-e67bc7d41e48?w=500",
+        "desc": "DM 平面設計"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1542204637-e67bc7d41e48?w=500",
+        "desc": "DM 平面設計"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1542204637-e67bc7d41e48?w=500",
+        "desc": "DM 平面設計"
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1542204637-e67bc7d41e48?w=500",
+        "desc": "DM 平面設計"
+      }
+    ],
+    "sales": [
+      {
+        "img": "https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?w=500",
+        "desc": "長條銷售頁",
+        "isLong": true
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?w=500",
+        "desc": "長條銷售頁",
+        "isLong": true
+      },
+      {
+        "img": "https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?w=500",
+        "desc": "長條銷售頁",
+        "isLong": true
+      }
+    ]
+  }
+}
